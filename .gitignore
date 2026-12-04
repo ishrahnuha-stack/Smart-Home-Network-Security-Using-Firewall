@@ -1,0 +1,28 @@
+# Compiled files
+out/
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.so
+*.d
+
+# Simulation generated results
+results/
+*.sca
+*.vec
+*.vci
+*.elog
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE local settings
+.vscode/
+.metadata/
+
+# Windows files
+Thumbs.db
+Desktop.ini

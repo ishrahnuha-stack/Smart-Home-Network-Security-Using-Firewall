@@ -1,0 +1,7 @@
+botnet-c2.example
+fake-bank.example
+malicious-download.example
+unauthorized-storage.example
+malware-download.example
+malicious-storage.example
+unsafe-server.example

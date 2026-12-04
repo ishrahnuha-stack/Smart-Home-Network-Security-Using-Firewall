@@ -1,4 +1,4 @@
-# Compiled files
+# OMNeT++ build files
 out/
 *.exe
 *.dll
@@ -8,7 +8,11 @@ out/
 *.so
 *.d
 
-# Simulation generated results
+# Generated backup files
+Makefile.*
+.qtenvrc
+
+# Simulation results
 results/
 *.sca
 *.vec
@@ -19,7 +23,7 @@ results/
 *.log
 *.tmp
 
-# IDE local settings
+# IDE settings
 .vscode/
 .metadata/
 

@@ -47,17 +47,18 @@ This project presents a multi-layer smart home security system developed using O
 
 ![Network Architecture](topology.png)
 
-### 2. Live Simulation Dashboard
+### 2. Simulation Configuration
+
+The simulation is configured and executed using OMNeT++ and Qtenv.
+
+![Simulation Configuration](image1.png)
+
+### 3. Live Simulation Dashboard
 
 The dashboard provides real-time monitoring of DNS queries, allowed and blocked requests, blacklist detection, automatic blocking, suspicious activities, and security alerts.
 
 ![Simulation Dashboard](output.png)
 
-### 3. Simulation Configuration
-
-The simulation is configured and executed using OMNeT++ and Qtenv.
-
-![Simulation Configuration](image1.png)
 
 ---
 ## Project Status
